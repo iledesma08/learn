@@ -1,3 +1,5 @@
+> **Moved:** This skill now lives in [iledesma08/istack](https://github.com/iledesma08/istack/tree/main/skills/learn). Install it with `npx skills add iledesma08/istack --skill learn`.
+
 # learn
 
 A skill for coding agents (Claude Code, Codex, OpenCode and others) that teaches you a topic over several sessions. The agent writes interactive lessons you open in the browser, asks you to try before it explains, and schedules reviews from what you got right without help.
